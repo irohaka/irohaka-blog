@@ -25,7 +25,7 @@
   <meta name="keywords" content="{{ . }}">
   {{ end }}{{ else }}{{ with .Params.tags }}
   <meta name="keywords" content="{{ . }}">{{ end }}{{ end }}
-  <meta name="robots" content="max-snippet:50, max-image-preview:large">
+  {{ if or (eq .Kind "taxonomy") (eq .Kind "term") (and (or (eq .Kind "home") (eq .Kind "section")) (gt .Paginator.PageNumber 1)) }}<meta name="robots" content="noindex, follow">{{ else }}<meta name="robots" content="max-snippet:50, max-image-preview:large">{{ end }}
   <meta name="viewport" content="width=device-width,initial-scale=1">
   {{ partial "opengraph.html" . }}
   {{ partial "twittercard.html" . }}
