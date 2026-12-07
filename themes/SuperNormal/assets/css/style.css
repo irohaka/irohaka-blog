@@ -160,7 +160,7 @@ li { margin-bottom: 0.8rem; }
 /* Images & media */
 img { max-width: 100%; height: auto; display: block; }
 figure { margin: 0; }
-figcaption { font-size: var(--fs-sm); color: var(--muted); line-height: 1.5; margin: 0.3rem 0 0.4rem; }
+figcaption { font-size: var(--fs-sm); font-weight: 400; color: var(--muted); line-height: 1.5; margin: 0.1rem 0 0; }
 iframe { width: 100%; border: 0; aspect-ratio: 16/9; }
 
 /* Header */
