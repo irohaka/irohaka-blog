@@ -9,7 +9,7 @@
         <figure>
             {{ $head_img := .Resources.GetMatch "images/featured.jpg" }}
             {{ if $head_img }}
-            {{ $small := $head_img.Fit "255x127 q100" }}
+            {{ $small := $head_img.Fit "510x255 q90" }}
             <a href="{{ .RelPermalink }}" title="{{ .Title }}"><img src="{{ $small.RelPermalink }}" max-width="255px" max-height="127.5px" alt="{{ .Title }}"></a>
             {{ else }}
             <a href="{{ .RelPermalink }}" title="{{ .Title }}"><img src="/images/eyecache.jpg" max-width="255px" max-height="127.5px" alt="{{ .Title }}"></a>
