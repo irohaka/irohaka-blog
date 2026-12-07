@@ -122,6 +122,11 @@ h2 { font-size: var(--fs-lg); margin-top: 1.25rem; }
 h3 { font-size: 1.1rem; margin-top: 1.1rem; }
 h4 { font-size: var(--fs-sm); font-weight: 600; line-height: 1.6; }
 
+/* Article body headings */
+.blog-content article:not(.contentfooter) h2 { font-size: clamp(1.3rem, 1.2rem + 0.6vw, 1.6rem); margin: 2.25rem 0 0.9rem; }
+.blog-content article:not(.contentfooter) h3 { font-size: 1.25rem; margin: 1.9rem 0 0.7rem; }
+.blog-content article:not(.contentfooter) h4 { font-size: 1.05rem; margin: 1.6rem 0 0.6rem; }
+
 /* Avoid conflicting text alignment rules */
 /* Use left alignment by default; justify only where intentional */
 
@@ -243,7 +248,7 @@ hr.dark { border: 1px dotted #888; margin: 20px 10px; }
 
 /* Back to top */
 #page_top { position: fixed; bottom: 30px; right: 20px; }
-#page_top a { background: var(--brand); color: #fff; text-align: center; text-decoration: none; padding: 13px 10px; border-radius: 30px; display: inline-block; min-width: 44px; min-height: 44px; }
+#page_top a { background: var(--brand); color: #fff; text-decoration: none; width: 48px; height: 48px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; }
 #page_top a:hover { background: var(--brand-hover); }
 #page_top a:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
 
