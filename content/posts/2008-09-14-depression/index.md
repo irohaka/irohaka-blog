@@ -3,7 +3,7 @@ title: "うつ病と自転車"
 author: irohaka
 type: post
 date: 2008-08-14T18:01:00+09:00
-url: /2008_Depression
+url: /2008_depression
 images: ["/images/featured.jpg"]
 featured_image: "images/featured.jpg"
 tags: [ "病気のはなし" ]

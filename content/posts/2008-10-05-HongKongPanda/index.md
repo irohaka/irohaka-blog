@@ -3,7 +3,7 @@ title: "香港へパンダを見に行く"
 author: irohaka
 type: post
 date: 2008-10-05T20:06:00+09:00
-url: /2008_10_hongkongPanda
+url: /2008_10_hongkongpanda
 images: ["/images/featured.jpg"]
 featured_image: "images/featured.jpg"
 archives : ["2008/10"]

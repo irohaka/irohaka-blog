@@ -4,7 +4,7 @@ author: irohaka
 type: post
 date: 2019-02-09T08:34:38
 archives : ["2019/02"]
-url: /SRAM_AXS
+url: /sram_axs
 images: ["images/featured.jpg"]
 featured_image: "images/featured.jpg"
 tags: [ "自転車のはなし" , "コンポーネント"]

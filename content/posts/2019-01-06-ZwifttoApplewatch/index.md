@@ -4,7 +4,7 @@ author: irohaka
 type: post
 date: 2019-01-06T13:29:09+00:00
 archives : ["2019/01"]
-url: /AppleWatchandZwift
+url: /applewatchandzwift
 images: ["images/featured.jpg"]
 featured_image: "images/featured.jpg"
 tags: [ "Zwift","スマートトレーナー","AppleWatch" ]

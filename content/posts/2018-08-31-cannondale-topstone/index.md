@@ -4,7 +4,7 @@ author: irohaka
 type: post
 date: 2018-08-31T14:39:20+00:00
 archives : ["2018/08"]
-url: /Cannondale_TOPSTONE
+url: /cannondale_topstone
 images: ["images/featured.jpg"]
 featured_image: "images/featured.jpg"
 tags: [ "Cannondale","自転車のはなし" ]

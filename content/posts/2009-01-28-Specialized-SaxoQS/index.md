@@ -3,7 +3,7 @@ title: "クイックステップとサクソバンク"
 author: irohaka
 type: post
 date: 2009-01-28T12:01:00+09:00
-url: /2009_01_SpecializedSaxoQS
+url: /2009_01_specializedsaxoqs
 images: ["/images/featured.jpg"]
 featured_image: "images/featured.jpg"
 archives : ["2009/01"]

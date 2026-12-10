@@ -4,7 +4,7 @@ author: irohaka
 type: post
 date: 2018-03-08T12:23:55+00:00
 archives : ["2018/03"]
-url: /Bryton-Rider310
+url: /bryton-rider310
 images: ["images/featured.jpg"]
 featured_image: "images/featured.jpg"
 tags: [ "サイクルコンピューター" ]

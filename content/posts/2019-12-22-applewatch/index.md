@@ -4,7 +4,7 @@ author: irohaka
 type: post
 date: 2019-12-22T14:30:40+09:00
 archives : ["2019/12"]
-url: /AppleWatch-to-Strava
+url: /applewatch-to-strava
 images: ["images/featured.jpg"]
 featured_image: "images/featured.jpg"
 tags: ["AppleWatch","サイクルコンピューター"]

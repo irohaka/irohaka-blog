@@ -4,7 +4,7 @@ author: irohaka
 type: post
 date: 2020-08-22T16:12:00+09:00
 archives : ["2020/08"]
-url: /202008_Sigmafp
+url: /202008_sigmafp
 images: ["/images/featured.jpg"]
 featured_image: "images/featured.jpg"
 tags: [ "カメラ" ]

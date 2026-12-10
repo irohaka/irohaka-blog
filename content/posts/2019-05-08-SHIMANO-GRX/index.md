@@ -1,6 +1,6 @@
 ---
 title: グラベルバイク向けコンポーネント「GRX」登場
-url: /SHIMANO_GRX
+url: /shimano_grx
 author: irohaka
 date: 2019-05-08T12:21:44+00:00
 archives : ["2019/05"]

@@ -4,7 +4,7 @@ author: irohaka
 type: post
 date: 2020-05-31T19:25:00+09:00
 archives : ["2020/05"]
-url: /20200531_Topstone
+url: /20200531_topstone
 images: ["/images/featured.jpg"]
 featured_image: "images/featured.jpg"
 tags: [ "キャノンデール" ]
