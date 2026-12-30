@@ -11,7 +11,7 @@ command = "hugo --gc --minify --cleanDestinationDir"
     Content-Security-Policy = "frame-ancestors 'none';"
 
 [context.production.environment]
-HUGO_VERSION = "0.173.0"
+HUGO_VERSION = "0.173.2"
 HUGO_ENV = "production"
 HUGO_ENABLEGITINFO = "true"
 
@@ -19,20 +19,20 @@ HUGO_ENABLEGITINFO = "true"
 command = "hugo --gc --minify --cleanDestinationDir --enableGitInfo"
 
 [context.split1.environment]
-HUGO_VERSION = "0.173.0"
+HUGO_VERSION = "0.173.2"
 HUGO_ENV = "production"
 
 [context.deploy-preview]
 command = "hugo --gc --minify --cleanDestinationDir --buildFuture -b $DEPLOY_PRIME_URL"
 
 [context.deploy-preview.environment]
-HUGO_VERSION = "0.173.0"
+HUGO_VERSION = "0.173.2"
 
 [context.branch-deploy]
 command = "hugo --gc --minify --cleanDestinationDir -b $DEPLOY_PRIME_URL"
 
 [context.branch-deploy.environment]
-HUGO_VERSION = "0.173.0"
+HUGO_VERSION = "0.173.2"
 
 [context.next.environment]
 HUGO_ENABLEGITINFO = "true"
